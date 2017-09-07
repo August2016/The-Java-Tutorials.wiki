@@ -8,12 +8,12 @@ tells you what collections are, and how they'll make your job easier and your pr
 
 A collection — sometimes called a container — is simply an object that groups multiple elements into a single unit. Collections are used to store, retrieve, manipulate, and communicate aggregate data. Typically, they represent data items that form a natural group, such as a poker hand (a collection of cards), a mail folder (a collection of letters), or a telephone directory (a mapping of names to phone numbers). If you have used the Java programming language — or just about any other programming language — you are already familiar with collections.
 
-集合（有时候也叫容器），简单来说就是把多个元素组成一个单元的一个对象。集合被用语存储、取回、操作和表示聚合数据。
+ 集合（有时候也叫容器），简单来说就是把多个元素组成一个单元的一个对象。集合被用语存储、取回、操作和表示聚合数据。
 一般情况下，它们表示构成自然群体的数据项，例如：扑克牌（纸牌的集合），邮件文件夹（邮件集合），或者电话簿（人名到电话的映射）。如果你使用过JAVA变成语言（或者其它编程语言），你已经对集合很熟悉了。
 
-What Is a Collections Framework?
+## What Is a Collections Framework?
 
-什么是集合框架？
+## 什么是集合框架？
 
 A collections framework is a unified architecture for representing and manipulating collections. All collections frameworks contain the following:
 
@@ -37,7 +37,7 @@ Apart from the Java Collections Framework, the best-known examples of collection
 
 Benefits of the Java Collections Framework
 
-Java集合框架的优点
+## Java集合框架的优点
 
 The Java Collections Framework provides the following benefits:
 
@@ -67,6 +67,5 @@ Reduces effort to design new APIs: This is the flip side of the previous advanta
 Fosters software reuse: New data structures that conform to the standard collection interfaces are by nature reusable. The same goes for new algorithms that operate on objects that implement these interfaces.
 
 重用：符合标准集合接口的新数据结构本质上是可重用的。对于实现这些接口的对象的新算法也是如此。
-
 
 
